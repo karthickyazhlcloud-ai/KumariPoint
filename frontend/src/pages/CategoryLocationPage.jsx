@@ -42,7 +42,7 @@ const CategoryLocationPage = () => {
         title={`${categoryName} in ${locationName}, Kanyakumari | KumariPoint`}
         description={`Explore active ${categoryName.toLowerCase()} in ${locationName}, Kanyakumari. View local business details, contact information, directions and reviews on KumariPoint.`}
         path={`/${seoSlug(categorySlug)}/${seoSlug(locationSlug)}`}
-        schema={{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${categoryName} in ${locationName}`, url: `https://kumaripoint-a5450.web.app/${seoSlug(categorySlug)}/${seoSlug(locationSlug)}` }}
+        schema={{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${categoryName} in ${locationName}`, url: `https://kumaripoint.com/${seoSlug(categorySlug)}/${seoSlug(locationSlug)}` }}
       />
       <h1 className="text-3xl font-serif font-bold capitalize mb-2">
         {categoryName} in {locationName}

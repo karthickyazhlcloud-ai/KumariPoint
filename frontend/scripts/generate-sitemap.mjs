@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 
 const scriptDirectory = dirname(fileURLToPath(import.meta.url));
 const frontendDirectory = resolve(scriptDirectory, '..');
-const siteOrigin = 'https://kumaripoint-a5450.web.app';
+const siteOrigin = 'https://kumaripoint.com';
 
 function readApiUrl() {
   if (process.env.VITE_API_URL) return process.env.VITE_API_URL.replace(/\/$/, '');

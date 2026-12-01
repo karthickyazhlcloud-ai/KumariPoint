@@ -282,7 +282,7 @@ const Home = ({ searchTerm, setSearchTerm }) => {
           '@context': 'https://schema.org',
           '@type': 'WebSite',
           name: 'KumariPoint',
-          url: 'https://kumaripoint-a5450.web.app/',
+          url: 'https://kumaripoint.com/',
           description: 'A local business directory for Kanyakumari district, Tamil Nadu, India.',
           inLanguage: 'en-IN',
         }}

@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin-dashboard
 Disallow: /admin-dashBoard
 
-Sitemap: https://kumaripoint-a5450.web.app/sitemap.xml
+Sitemap: https://kumaripoint.com/sitemap.xml

@@ -25,10 +25,10 @@ export default async function share(req, res) {
     const { business } = await response.json();
     if (!business) throw new Error('Business was not found');
 
-    const canonicalUrl = `https://KumariPoint.in/${slug(business.category)}/${slug(business.location)}/${slug(business.businessName)}`;
+    const canonicalUrl = `https://kumaripoint.com/${slug(business.category)}/${slug(business.location)}/${slug(business.businessName)}`;
     const title = `${business.businessName} | KumariPoint`;
     const description = `${business.category} in ${business.location}`;
-    const image = business.img || 'https://KumariPoint.in/og-cover.jpg';
+    const image = business.img || 'https://kumaripoint.com/og-cover.jpg';
     const metadata = `
       <title>${escapeHtml(title)}</title>
       <meta name="description" content="${escapeHtml(description)}" />

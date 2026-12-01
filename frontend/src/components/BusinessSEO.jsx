@@ -13,11 +13,11 @@ const BusinessSEO = ({ business }) => {
   const schema = {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
-    '@id': `https://kumaripoint-a5450.web.app${path}#business`,
+    '@id': `https://kumaripoint.com${path}#business`,
     name: business.businessName,
     description: business.aboutBusness || description,
     image: image ? [image] : undefined,
-    url: `https://kumaripoint-a5450.web.app${path}`,
+    url: `https://kumaripoint.com${path}`,
     telephone: business.phone || undefined,
     address: {
       '@type': 'PostalAddress',
