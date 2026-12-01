@@ -51,7 +51,7 @@ const CategoryPage = () => {
         title={`${categoryName} in Kanyakumari | KumariPoint`}
         description={`Find trusted ${categoryName.toLowerCase()} businesses in Kanyakumari district. Compare local listings, contact details, locations and customer reviews on KumariPoint.`}
         path={`/${seoSlug(categorySlug)}`}
-        schema={{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${categoryName} in Kanyakumari`, url: `https://KumariPoint-8592a.web.app/${seoSlug(categorySlug)}` }}
+        schema={{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${categoryName} in Kanyakumari`, url: `https://kumaripoint-a5450.web.app/${seoSlug(categorySlug)}` }}
       />
       <h1 className="text-3xl font-serif font-bold capitalize mb-2">{categoryName} Businesses</h1>
       <p className="text-gray-500 mb-8">Showing all active {categoryName} in Kanyakumari</p>
