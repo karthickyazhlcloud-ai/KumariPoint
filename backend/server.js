@@ -6,7 +6,12 @@ dotenv.config();
 
 const { pool, initializeDatabase } = require('./db');
 const app = express();
-app.use(cors());
+app.use(cors({
+  origin: [
+    'https://kumaripoint.com',
+    'https://kumaripoint-a5450.web.app',
+  ],
+}));
 const paymentController = require('./utils/paymentController');
 app.post('/api/razorpay-webhook', express.raw({ type: 'application/json' }), paymentController.handleRazorpayWebhook);
 app.use(express.json({ limit: '10mb' }));
