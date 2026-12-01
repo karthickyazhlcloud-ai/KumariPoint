@@ -6,6 +6,7 @@ dotenv.config();
 
 const { pool, initializeDatabase } = require('./db');
 const app = express();
+const { sitemapHandler } = require('./utils/sitemap');
 app.use(cors({
   origin: [
     'https://kumaripoint.com',
@@ -24,6 +25,7 @@ app.use('/api/reviews', require('./routes/reviewRoutes'));
 app.use('/api/admin', require('./routes/dashboardRoutes'));
 app.post('/api/create-order', paymentController.createOrder);
 app.get('/api/pricing', paymentController.getPricing);
+app.get('/sitemap.xml', sitemapHandler(pool));
 app.post('/api/payment-failed', paymentController.notifyPaymentFailure);
 app.get('/', (_req, res) => res.send('KumariPoint Backend Server is running smoothly!'));
 

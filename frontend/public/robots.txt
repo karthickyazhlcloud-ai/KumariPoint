@@ -4,3 +4,4 @@ Disallow: /admin-dashboard
 Disallow: /admin-dashBoard
 
 Sitemap: https://kumaripoint.com/sitemap.xml
+Sitemap: https://kumaripoint-1.onrender.com/sitemap.xml
